@@ -41,46 +41,48 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyCLijN9U1vqxozi37To5Ew8t2tMKJQ4Q_c',
-    appId: '1:122114115247:web:b07450fb18b9846c3cb65a',
-    messagingSenderId: '122114115247',
-    projectId: 'ecommerce-app-68668',
-    authDomain: 'ecommerce-app-68668.firebaseapp.com',
-    storageBucket: 'ecommerce-app-68668.firebasestorage.app',
+    apiKey: 'AIzaSyAkO5EJv8u-5d9Ie9pNcM-unMyYxgZpyhQ',
+    appId: '1:1029079198473:web:ad5913dd964685b37f81d8',
+    messagingSenderId: '1029079198473',
+    projectId: 'pantua-ecommerce-app',
+    authDomain: 'pantua-ecommerce-app.firebaseapp.com',
+    storageBucket: 'pantua-ecommerce-app.firebasestorage.app',
+    measurementId: 'G-K1LML51WJQ',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyBP8ynP2Dxssk9YU444MSDZWCHJxPvFqek',
-    appId: '1:122114115247:android:e5bf2f613dfee05f3cb65a',
-    messagingSenderId: '122114115247',
-    projectId: 'ecommerce-app-68668',
-    storageBucket: 'ecommerce-app-68668.firebasestorage.app',
+    apiKey: 'AIzaSyBtOriVBCiLPCezXzzosEdDcpeJbH13_E4',
+    appId: '1:1029079198473:android:dbef03c84315d0237f81d8',
+    messagingSenderId: '1029079198473',
+    projectId: 'pantua-ecommerce-app',
+    storageBucket: 'pantua-ecommerce-app.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyBtB1VN6yZ3kYGBP42ZQLfj_oMreUAz93o',
-    appId: '1:122114115247:ios:5adff26c4959ddae3cb65a',
-    messagingSenderId: '122114115247',
-    projectId: 'ecommerce-app-68668',
-    storageBucket: 'ecommerce-app-68668.firebasestorage.app',
-    iosBundleId: 'com.ecommerce.app',
+    apiKey: 'AIzaSyCxWzO6pyCjKWkLTXNAzb8bqsaCccXmMoI',
+    appId: '1:1029079198473:ios:75cdaacecfb34c147f81d8',
+    messagingSenderId: '1029079198473',
+    projectId: 'pantua-ecommerce-app',
+    storageBucket: 'pantua-ecommerce-app.firebasestorage.app',
+    iosBundleId: 'com.example.app',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyBtB1VN6yZ3kYGBP42ZQLfj_oMreUAz93o',
-    appId: '1:122114115247:ios:5adff26c4959ddae3cb65a',
-    messagingSenderId: '122114115247',
-    projectId: 'ecommerce-app-68668',
-    storageBucket: 'ecommerce-app-68668.firebasestorage.app',
-    iosBundleId: 'com.ecommerce.app',
+    apiKey: 'AIzaSyCxWzO6pyCjKWkLTXNAzb8bqsaCccXmMoI',
+    appId: '1:1029079198473:ios:75cdaacecfb34c147f81d8',
+    messagingSenderId: '1029079198473',
+    projectId: 'pantua-ecommerce-app',
+    storageBucket: 'pantua-ecommerce-app.firebasestorage.app',
+    iosBundleId: 'com.example.app',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyCLijN9U1vqxozi37To5Ew8t2tMKJQ4Q_c',
-    appId: '1:122114115247:web:1e2960bd84c113fd3cb65a',
-    messagingSenderId: '122114115247',
-    projectId: 'ecommerce-app-68668',
-    authDomain: 'ecommerce-app-68668.firebaseapp.com',
-    storageBucket: 'ecommerce-app-68668.firebasestorage.app',
+    apiKey: 'AIzaSyAkO5EJv8u-5d9Ie9pNcM-unMyYxgZpyhQ',
+    appId: '1:1029079198473:web:f647a3523d283cd67f81d8',
+    messagingSenderId: '1029079198473',
+    projectId: 'pantua-ecommerce-app',
+    authDomain: 'pantua-ecommerce-app.firebaseapp.com',
+    storageBucket: 'pantua-ecommerce-app.firebasestorage.app',
+    measurementId: 'G-M7TW39GPQH',
   );
 }
