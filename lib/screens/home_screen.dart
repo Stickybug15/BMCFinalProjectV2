@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:cloud_firestore/cloud_firestore.dart'; // 1. ADD THIS IMPORT
 import 'package:myapp/screens/admin_panel_screen.dart'; // 2. ADD THIS
 import 'package:myapp/widgets/product_card.dart'; // 1. ADD THIS IMPORT
+import 'package:myapp/screens/product_detail_screen.dart'; // 1. ADD THIS IMPORT
 
 // Part 2: Widget Definition
 class HomeScreen extends StatefulWidget {
@@ -151,6 +152,20 @@ class _HomeScreenState extends State<HomeScreen> {
                 productName: productData['name'],
                 price: productData['price'],
                 imageUrl: productData['imageUrl'],
+                // 4. --- THIS IS THE NEW PART ---
+                //    Add the onTap property
+                onTap: () {
+                  // 5. Navigate to the new screen
+                  Navigator.of(context).push(
+                    MaterialPageRoute(
+                      builder: (context) => ProductDetailScreen(
+                        // 6. Pass the data to the new screen
+                        productData: productData,
+                        productId: productDoc.id, // 7. Pass the unique ID!
+                      ),
+                    ),
+                  );
+                },
               );
             },
           );
